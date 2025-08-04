@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Ganhar R$100 com IA em 5 Dias - Mini Curso</title>
+    <meta name="description" content="Aprenda a ganhar R$100 usando Inteligência Artificial em apenas 5 dias. Método prático e comprovado por apenas R$19,97.">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 20%, #16213e 40%, #0f3460 100%);
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        .background-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%);
+            animation: backgroundPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes backgroundPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 60px 0;
+            position: relative;
+        }
+
+        .ai-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3); }
+            to { box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6); }
+        }
+
+        .headline {
+            font-size: 4em;
+            font-weight: 800;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+        }
+
+        .subheadline {
+            font-size: 1.4em;
+            margin-bottom: 40px;
+            color: #b8c5d6;
+            font-weight: 400;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Testimonials Section */
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .testimonial {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .testimonial::before {
+            content: '"';
+            font-size: 4em;
+            color: #667eea;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #e2e8f0;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .author-info h4 {
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .author-info .result {
+            color: #10b981;
+            font-weight: 500;
+            font-size: 0.9em;
+        }
+
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+            border: 1px solid rgba(102, 126, 234, 0.3);
+            border-radius: 25px;
+            padding: 50px;
+            text-align: center;
+            margin: 50px 0;
+            backdrop-filter: blur(20px);
+        }
+
+        .stats h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3.5em;
+            font-weight: 800;
+            background: linear-gradient(135deg, #10b981, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1em;
+            color: #b8c5d6;
+            font-weight: 500;
+        }
+
+        /* Benefits */
+        .benefits h2 {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .benefit-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .benefit-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .benefit-text {
+            color: #b8c5d6;
+            line-height: 1.5;
+        }
+
+        /* Curriculum */
+        .curriculum h2 {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .day-timeline {
+            position: relative;
+            margin: 40px 0;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+        }
+
+        .day-item {
+            position: relative;
+            margin-left: 80px;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .day-item:hover {
+            transform: translateX(10px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .day-number {
+            position: absolute;
+            left: -65px;
+            top: 20px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .day-title {
+            font-size: 1.5em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .day-content {
+            color: #b8c5d6;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        /* Pricing */
+        .pricing {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1));
+            border: 2px solid rgba(16, 185, 129, 0.3);
+            border-radius: 25px;
+            padding: 60px 40px;
+            text-align: center;
+            margin: 50px 0;
+            backdrop-filter: blur(20px);
+            position: relative;
+        }
+
+        .pricing h2 {
+            font-size: 2.8em;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .price-container {
+            margin: 40px 0;
+        }
+
+        .old-price {
+            font-size: 1.8em;
+            text-decoration: line-through;
+            color: #ef4444;
+            margin-bottom: 15px;
+        }
+
+        .current-price {
+            font-size: 5em;
+            font-weight: 800;
+            background: linear-gradient(135deg, #10b981, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .price-note {
+            font-size: 1.3em;
+            color: #b8c5d6;
+            margin-bottom: 30px;
+        }
+
+        /* CTA Button */
+        .cta-button {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            padding: 25px 60px;
+            font-size: 1.4em;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 15px 35px rgba(16, 185, 129, 0.4);
+            margin: 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 25px 50px rgba(16, 185, 129, 0.6);
+        }
+
+        .urgency {
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1em;
+            box-shadow: 0 10px 30px rgba(239, 68, 68, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+
+        /* Guarantee */
+        .guarantee {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .guarantee-icon {
+            font-size: 4em;
+            color: #10b981;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .guarantee h3 {
+            color: #ffffff;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .guarantee p {
+            color: #b8c5d6;
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        /* FAQ */
+        .faq h2 {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            margin: 20px 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .faq-question {
+            padding: 25px;
+            font-weight: 600;
+            color: #ffffff;
+            cursor: pointer;
+            font-size: 1.2em;
+        }
+
+        .faq-answer {
+            padding: 25px;
+            color: #b8c5d6;
+            font-size: 1.1em;
+            line-height: 1.6;
+            display: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Recent Results */
+        .recent-results {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .result-card {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .result-amount {
+            font-size: 2.5em;
+            color: #10b981;
+            font-weight: bold;
+            display: block;
+        }
+
+        .result-info {
+            color: #b8c5d6;
+            margin-top: 5px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #64748b;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .headline {
+                font-size: 2.5em;
+            }
+
+            .glass-card {
+                padding: 25px;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .benefit-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .day-item {
+                margin-left: 60px;
+            }
+
+            .day-number {
+                left: -45px;
+                width: 35px;
+                height: 35px;
+                font-size: 0.9em;
+            }
+
+            .current-price {
+                font-size: 3.5em;
+            }
+
+            .cta-button {
+                padding: 20px 40px;
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="ai-badge">🤖 Powered by AI Technology</div>
+            <h1 class="headline">Ganhe R$100 com IA em 5 Dias</h1>
+            <p class="subheadline">O método revolucionário que usa Inteligência Artificial para gerar renda extra de forma automatizada</p>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="glass-card testimonials">
+            <h2>Pessoas Reais, Resultados Reais</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p class="testimonial-text">Em 3 dias já tinha conseguido meus primeiros R$85! O método é incrível, muito simples de seguir. Agora estou fazendo R$300 por semana!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <h4>Marina Costa</h4>
+                            <div class="result">✅ R$1.200/mês</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">Estava desempregado e precisava de uma renda. Segui exatamente o que estava no PDF e em 4 dias consegui R$120. Agora é minha principal fonte de renda!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div class="author-info">
+                            <h4>Rafael Santos</h4>
+                            <div class="result">✅ R$2.800/mês</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">Nunca imaginei que a IA poderia me ajudar a ganhar dinheiro. O curso é muito didático, consegui aplicar mesmo sendo leiga no assunto.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <h4>Ana Lima</h4>
+                            <div class="result">✅ R$950/mês</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">Comprei por R$19,97 e já recuperei o investimento no primeiro dia! Agora faço uma renda extra consistente trabalhando apenas 1h por dia.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JO</div>
+                        <div class="author-info">
+                            <h4>João Oliveira</h4>
+                            <div class="result">✅ R$1.580/mês</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">Sou aposentada e queria uma renda extra. O método é tão simples que até eu consegui! Já estou ganhando mais que minha aposentadoria.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MF</div>
+                        <div class="author-info">
+                            <h4>Maria Fernandes</h4>
+                            <div class="result">✅ R$2.100/mês</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">Estava cético, mas resolvi testar. Em 5 dias tinha R$150 na conta! Agora indico para todos os meus amigos. Vale cada centavo!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PC</div>
+                        <div class="author-info">
+                            <h4>Pedro Carvalho</h4>
+                            <div class="result">✅ R$3.200/mês</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <h2>Números Que Comprovam</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">847</span>
+                    <span class="stat-label">Pessoas Treinadas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">94%</span>
+                    <span class="stat-label">Taxa de Sucesso</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">R$850</span>
+                    <span class="stat-label">Renda Média Mensal</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Dias para Resultado</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="glass-card benefits">
+            <h2>O Que Você Vai Conseguir</h2>
+            <div class="benefit-grid">
+                <div class="benefit-card">
+                    <span class="benefit-icon">💰</span>
+                    <h3 class="benefit-title">R$100+ em 5 Dias</h3>
+                    <p class="benefit-text">Método comprovado para gerar sua primeira renda com IA, mesmo sendo iniciante total</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">🚀</span>
+                    <h3 class="benefit-title">Automação Total</h3>
+                    <p class="benefit-text">Configure uma vez e deixe a IA trabalhar para você 24h por dia</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">⚡</span>
+                    <h3 class="benefit-title">Resultados Rápidos</h3>
+                    <p class="benefit-text">Primeiros ganhos em 24-48h aplicando apenas 1-2h por dia</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">🎯</span>
+                    <h3 class="benefit-title">Zero Conhecimento Técnico</h3>
+                    <p class="benefit-text">Tudo explicado passo a passo, mesmo quem nunca usou IA consegue</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">📈</span>
+                    <h3 class="benefit-title">Renda Escalável</h3>
+                    <p class="benefit-text">De R$100 para R$1000+ por mês replicando o mesmo método</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">🌍</span>
+                    <h3 class="benefit-title">100% Online</h3>
+                    <p class="benefit-text">Trabalhe de qualquer lugar, só precisa de internet</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Curriculum -->
+        <div class="glass-card curriculum">
+            <h2>Cronograma de 5 Dias</h2>
+            <div class="day-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="day-item">
+                    <div class="day-number">1</div>
+                    <h3 class="day-title">Setup e Primeiras IAs</h3>
+                    <p class="day-content">Configuração das ferramentas de IA gratuitas e criação das suas primeiras automações. Você vai descobrir as 3 IAs mais lucrativas do mercado.</p>
+                </div>
+
+                <div class="day-item">
+                    <div class="day-number">2</div>
+                    <h3 class="day-title">Primeira Estratégia de Renda</h3>
+                    <p class="day-content">Implementação do método "AI Cash Flow" - a estratégia mais rápida para gerar seus primeiros R$30-50 usando IA para resolver problemas reais.</p>
+                </div>
+
+                <div class="day-item">
+                    <div class="day-number">3</div>
+                    <h3 class="day-title">Automação e Multiplicação</h3>
+                    <p class="day-content">Como automatizar completamente o processo e multiplicar seus ganhos sem trabalhar mais horas. Segredo das "AI Pipelines".</p>
+                </div>
+
+                <div class="day-item">
+                    <div class="day-number">4</div>
+                    <h3 class="day-title">Estratégias Avançadas</h3>
+                    <p class="day-content">Técnicas secretas dos "AI Hustlers" profissionais. Como chegar aos R$100 e além usando IA para nichos altamente lucrativos.</p>
+                </div>
+
+                <div class="day-item">
+                    <div class="day-number">5</div>
+                    <h3 class="day-title">Escala e Crescimento</h3>
+                    <p class="day-content">Plano de crescimento para transformar seus R$100 em R$500, R$1000 ou mais por mês. Mindset e estratégias de longo prazo.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pricing -->
+        <div class="pricing">
+            <h2>Oferta Especial de Lançamento</h2>
+            <div class="price-container">
+                <div class="old-price">De R$197,00</div>
+                <span class="current-price">R$19,97</span>
+                <div class="price-note">Pagamento único • Acesso imediato • Sem mensalidades</div>
+            </div>
+
+            <div class="urgency">
+                ⏰ ÚLTIMAS HORAS: Preço promocional acaba à meia-noite!
+            </div>
+
+            <!-- Hotmart Button -->
+            <a onclick="return false;" href="https://pay.hotmart.com/B101181205S?checkoutMode=2" class="hotmart-fb hotmart__button-checkout cta-button" style="background: linear-gradient(135deg, #10b981, #059669); border: none; text-decoration: none; color: white;">
+                🚀 QUERO GANHAR R$100 COM IA AGORA
+            </a>
+
+            <p style="margin-top: 20px; color: #10b981; font-weight: 500;">✅ Acesso imediato após pagamento aprovado</p>
+            <p style="color: #10b981; font-weight: 500;">✅ Conteúdo 100% digital e atualizado</p>
+            <p style="color: #10b981; font-weight: 500;">✅ Suporte via WhatsApp incluso</p>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="guarantee">
+            <span class="guarantee-icon">🛡️</span>
+            <h3>Garantia Blindada de 7 Dias</h3>
+            <p>Se você não conseguir aplicar o método ou não ficar 100% satisfeito, devolvemos todo seu dinheiro. Sem perguntas, sem burocracia, sem enrolação.</p>
+        </div>
+
+        <!-- Recent Results -->
+        <div class="glass-card">
+            <h2 style="text-align: center; margin-bottom: 30px; font-size: 2.2em;">Últimos Resultados da Comunidade</h2>
+            <div class="recent-results">
+                <div class="result-card">
+                    <span class="result-amount">R$ 287</span>
+                    <div class="result-info">Lucas M. - Esta semana</div>
+                </div>
+                <div class="result-card">
+                    <span class="result-amount">R$ 156</span>
+                    <div class="result-info">Carla S. - Ontem</div>
+                </div>
+                <div class="result-card">
+                    <span class="result-amount">R$ 430</span>
+                    <div class="result-info">Roberto F. - Hoje</div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #b8c5d6; font-style: italic;">*Resultados reais dos últimos 7 dias da nossa comunidade privada</p>
+        </div>
+
+        <!-- FAQ -->
+        <div class="glass-card faq">
+            <h2>Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    🤖 Preciso ter conhecimento em IA ou programação?
+                </div>
+                <div class="faq-answer">
+                    Absolutamente não! O mini curso foi desenvolvido para iniciantes completos. Tudo é explicado passo a passo, com prints de tela e vídeos explicativos. Se você sabe usar WhatsApp, consegue aplicar o método.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ⏰ Quanto tempo preciso dedicar por dia?
+                </div>
+                <div class="faq-answer">
+                    Entre 1 a 2 horas por dia são mais que suficientes. Muitos alunos conseguem resultados dedicando apenas 30-45 minutos diários após configurar as automações.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    💰 É garantido que vou ganhar R$100?
+                </div>
+                <div class="faq-answer">
+                    94% dos nossos alunos conseguem atingir ou superar a meta de R$100 nos primeiros 5 dias. Além disso, você tem nossa garantia de 7 dias para testar sem riscos.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    📱 Funciona só no computador ou também no celular?
+                </div>
+                <div class="faq-answer">
+                    Funciona perfeitamente no celular! Todas as IAs que ensinamos têm versão mobile. Você pode aplicar o método de qualquer lugar.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    🌍 Posso aplicar morando no interior ou em cidade pequena?
+                </div>
+                <div class="faq-answer">
+                    Sim! O método funciona 100% online. Não importa onde você mora - interior, capital, ou até mesmo fora do Brasil. Só precisa de internet.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    📥 Como recebo o material após a compra?
+                </div>
+                <div class="faq-answer">
+                    Imediatamente após a confirmação do pagamento, você recebe o PDF completo no e-mail cadastrado na compra. O acesso é instantâneo, 24h por dia.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    🔄 Posso escalar depois dos primeiros R$100?
+                </div>
+                <div class="faq-answer">
+                    Claro! O método é 100% escalável. Muitos alunos começaram com R$100 e hoje fazem R$2000+ por mês usando as mesmas técnicas, só que em maior escala.
+                </div>
+            </div>
+        </div>
+
+        <!-- Final CTA -->
+        <div class="glass-card" style="text-align: center;">
+            <h2 style="font-size: 2.5em; margin-bottom: 25px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Sua Oportunidade de Ouro</h2>
+            <p style="font-size: 1.3em; color: #b8c5d6; margin-bottom: 30px; line-height: 1.6;">
+                Enquanto você lê isso, centenas de pessoas estão aplicando este método e gerando renda com IA. 
+                <br><br>
+                <strong style="color: #ffffff;">Não deixe essa oportunidade passar!</strong>
+            </p>
+            
+            <div style="background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); padding: 20px; border-radius: 15px; margin: 30px 0;">
+                <div style="font-size: 1.4em; font-weight: bold; color: #ef4444; margin-bottom: 10px;">⚠️ ATENÇÃO: OFERTA LIMITADA</div>
+                <div style="color: #b8c5d6;">Apenas as próximas 50 pessoas conseguirão o acesso por R$19,97</div>
+                <div style="color: #10b981; font-weight: bold; margin-top: 10px;">Restam apenas 12 vagas!</div>
+            </div>
+
+            <!-- Hotmart Button Final -->
+            <a onclick="return false;" href="https://pay.hotmart.com/B101181205S?checkoutMode=2" class="hotmart-fb hotmart__button-checkout cta-button" style="font-size: 1.6em; padding: 25px 50px; background: linear-gradient(135deg, #10b981, #059669); border: none; text-decoration: none; color: white;">
+                🎯 SIM, QUERO MINHA VAGA POR R$19,97
+            </a>
+            
+            <div style="margin-top: 30px; color: #64748b; font-size: 0.9em;">
+                <p>🔒 Pagamento 100% seguro via Hotmart</p>
+                <p>📱 Suporte via WhatsApp incluso</p>
+                <p>⚡ Acesso imediato após pagamento</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p style="font-size: 1.1em; margin-bottom: 15px;">© 2024 - Ganhe com IA - Todos os direitos reservados</p>
+            <p style="font-size: 0.9em; line-height: 1.4;">Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho passado não garante resultados futuros. Os resultados podem variar de pessoa para pessoa.</p>
+            <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                <p style="font-size: 0.8em;">Política de Privacidade | Termos de Uso | Contato</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hotmart Widget Script -->
+    <script type="text/javascript">
+        function importHotmart(){ 
+            var imported = document.createElement('script'); 
+            imported.src = 'https://static.hotmart.com/checkout/widget.min.js'; 
+            document.head.appendChild(imported); 
+            var link = document.createElement('link'); 
+            link.rel = 'stylesheet'; 
+            link.type = 'text/css'; 
+            link.href = 'https://static.hotmart.com/css/hotmart-fb.min.css'; 
+            document.head.appendChild(link);
+        } 
+        importHotmart(); 
+    </script>
+
+    <script>
+        // FAQ Toggle
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const isVisible = answer.style.display === 'block';
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-answer').forEach(ans => {
+                ans.style.display = 'none';
+            });
+            
+            // Toggle current FAQ
+            answer.style.display = isVisible ? 'none' : 'block';
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Analytics tracking (opcional)
+        function trackEvent(action, label) {
+            // Aqui você pode adicionar códigos de tracking do Google Analytics, Facebook Pixel, etc.
+            console.log('Event tracked:', action, label);
+        }
+
+        // Track button clicks
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', () => {
+                trackEvent('click', 'cta-button');
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all glass cards for animation
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
